@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Smart TODO — Responsive App</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<h1 class="logo">Smart<span class="accent">ToDo</span></h1>
+<nav class="nav">
+<button id="filter-all" class="nav-btn active">All</button>
+<button id="filter-active" class="nav-btn">Active</button>
+<button id="filter-completed" class="nav-btn">Completed</button>
+</nav>
+</div>
+</header>
+
+
+<main class="container main-grid" id="app">
+<!-- Left column: form and stats -->
+<section class="panel panel-left">
+<form id="task-form" novalidate>
+<label for="title">New task</label>
+<input id="title" name="title" type="text" placeholder="e.g. Finish NVQ assignment" maxlength="80" required />
+<label for="due">Due (optional)</label>
+<input id="due" name="due" type="date" />
+<div class="form-row">
+<button type="submit" class="btn primary">Add Task</button>
+<button type="button" id="clear-all" class="btn">Clear All</button>
+</div>
+<p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+</form>
+
+
+<div class="stats" aria-live="polite">
+<p>Total: <span id="total-count">0</span></p>
+<p>Active: <span id="active-count">0</span></p>
+<p>Completed: <span id="completed-count">0</span></p>
+</div>
+</section>
+
+
+<!-- Right column: task list -->
+<section class="panel panel-right">
+<ul id="task-list" class="task-list" aria-live="polite"></ul>
+</section>
+</main>
+
+
+<button id="fab" title="Add task">+</button>
+
+
+<footer class="site-footer">
+<div class="container">
+<small>SmartToDo • demo project • 2025</small>
+</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
